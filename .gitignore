@@ -1,0 +1,10 @@
+# PHP temporary files
+*.php~
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea

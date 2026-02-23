@@ -5,7 +5,11 @@ namespace WP_Moda;
 use WP_Moda\Core\Config;
 use WP_Moda\Core\Container;
 use WP_Moda\Interfaces\BootableInterface;
+use WP_Moda\Services\Database\CelebritiesRepository;
 use WP_Moda\Services\Database\Schema;
+use WP_Moda\Services\Database\StylistRepsRepository;
+use WP_Moda\Services\Database\StylistsCelebrityRepository;
+use WP_Moda\Services\Database\StylistsRepository;
 
 /**
  * Main Plugin Class
@@ -28,8 +32,11 @@ final class Plugin {
      * Services for Admin Dashboard only.
      */
     private array $adminServices = [
-//        Admin\AdminMenu::class,
-//        Admin\DataDisplayPage::class,
+        Admin\AdminMenu::class,
+        StylistsRepository::class,
+        StylistRepsRepository::class,
+        StylistsCelebrityRepository::class,
+        CelebritiesRepository::class,
     ];
 
     /**
